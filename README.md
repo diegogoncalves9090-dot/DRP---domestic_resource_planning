@@ -23,3 +23,8 @@ Sabe quando você está no mercado e não lembra se ainda tem café, detergente 
 ├── icon-192.png        # Ícone da aplicação (192x192)
 ├── icon-512.png        # Ícone da aplicação (512x512)
 └── README.md           # Documentação do projeto
+```
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT — sinta-se à vontade para usar e adaptar.
